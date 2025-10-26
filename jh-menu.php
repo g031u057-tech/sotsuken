@@ -20,8 +20,8 @@
                 <li><a href="jh-p04.php">３．盛岡藩の藩米輸送と黒沢尻河岸</a></li>
                 <li><a href="jh-p05.php">４．川と生きる</a></li>
                 <li><a href="jh-p06.php">５．古文書で見る諸相</a></li>
-                <li><a href="jh-p06-research.php">６．近年の研究</a></li>
-                <li><a href="jh-p08.php">まとめ</a></li>
+                <li><a href="jh-p07.php">６．近年の研究</a></li>
+                <li><a href="jh-p08.php">舟運アーカイブシステム</a></li>
             </ul>
         </nav>
     </div>
